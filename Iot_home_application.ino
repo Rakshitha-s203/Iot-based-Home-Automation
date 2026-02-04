@@ -1,7 +1,7 @@
-//  Blynk Credentials
-#define BLYNK_TEMPLATE_ID "HomeAutomation"
-#define BLYNK_TEMPLATE_NAME "IOT Home Automtion"
-#define BLYNK_AUTH_TOKEN "F922WedXuX558rEfkc9Hx73vVTWgh8Gh"
+// 🔹 Blynk Credentials
+#define BLYNK_TEMPLATE_ID "YOUR_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "Home Automation"
+#define BLYNK_AUTH_TOKEN "YOUR_AUTH_TOKEN"
 
 #include <WiFi.h>
 #include <WiFiClient.h>
@@ -11,8 +11,8 @@
 #define BLYNK_PRINT Serial
 
 // 🔹 WiFi Credentials
-char ssid[] = "OPPO A16";
-char pass[] = "abcdefgh";
+char ssid[] = "YOUR_WIFI_NAME";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 // 🔹 Relay Pin
 #define RELAY_PIN 27
@@ -51,5 +51,6 @@ void loop()
 {
   Blynk.run();
 }
+
 
 
